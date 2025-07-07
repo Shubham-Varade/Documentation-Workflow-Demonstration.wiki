@@ -1,1 +1,1 @@
-Text to be replaced
+Adding some content to new page
